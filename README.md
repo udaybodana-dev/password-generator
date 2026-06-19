@@ -2,6 +2,8 @@
 
 A sleek, premium, and fully responsive **Password Generator** built with modern HTML, CSS, and pure JavaScript. Effortlessly generate secure and complex passwords tailored to your requirements.
 
+`Documentation Update (2026): Added live deployment link -` https://udaybodana-dev.github.io/password-generator/
+
 ---
 
 ## ✨ Features
